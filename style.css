@@ -55,3 +55,8 @@ footer{border-top:3px solid var(--ink);margin-top:56px;padding-top:22px;padding-
 footer p{margin:0 0 4px}
 @media (max-width:720px){.rack{grid-template-columns:1fr 1fr;padding-top:34px}.job{grid-template-columns:1fr}.paper{padding:28px 22px}.certs li{flex-wrap:wrap;gap:0}}
 @media (prefers-reduced-motion:reduce){.plug{transition:none}}
+.who{display:flex;flex-wrap:wrap;align-items:flex-end;gap:22px 34px}
+.me{display:block;width:clamp(130px,24vw,240px);height:auto;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--mus);margin:0 8px 8px 0}
+.acts{display:flex;flex-wrap:wrap;gap:8px 26px;margin:0 0 20px;font-weight:600}
+.pdf{display:block;width:100%;max-width:640px;aspect-ratio:7.5/13;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:#fff}
+.pdf .paper{border:0;box-shadow:none}
