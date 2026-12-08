@@ -6,6 +6,8 @@ body.home::before{background:linear-gradient(90deg,var(--mus) 25%,var(--ultra) 0
 h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:.95;margin:0}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--ultra);outline-offset:3px}
+.skip{position:absolute;left:-9999px;background:var(--ink);color:#fff;padding:8px 14px;font-weight:600;z-index:10}
+.skip:focus{left:12px;top:12px}
 .wrap{max-width:960px;margin:0 auto;padding:0 22px}
 .top{display:flex;flex-wrap:wrap;gap:4px 24px;padding-top:16px;padding-bottom:16px;font-weight:600}
 .top a{--c:var(--ink);text-decoration:none;border-bottom:4px solid transparent;transition:border-color .2s}
@@ -60,7 +62,7 @@ footer p{margin:0 0 4px}
 @media (max-width:900px){.port h3{font-size:1.65rem}}
 @media (max-width:720px){.rack{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:34px}.port h3{font-size:1.5rem}.job{grid-template-columns:1fr}.paper{padding:28px 22px}.certs li{flex-wrap:wrap;gap:0}}
 @media (max-width:400px){.port h3{font-size:1.25rem}}
-@media (prefers-reduced-motion:reduce){.plug,.port,.top a,.acts a{transition:none}}
+@media (prefers-reduced-motion:reduce){.plug,.port,.top a,.acts a{transition:none}.port:hover,.port:focus-visible,.port:hover .plug,.port:focus-visible .plug,.acts a:hover,.acts a:focus-visible{transform:none}}
 .who{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;gap:22px 34px}
 .me{display:block;width:clamp(200px,26vw,300px);height:100%;object-fit:cover;object-position:center top;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--mus);margin:0 8px 8px 0}
 @media (max-width:720px){.who{grid-template-columns:1fr}.me{width:min(260px,70vw);height:auto;justify-self:start}}
