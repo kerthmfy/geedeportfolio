@@ -45,6 +45,8 @@ h2{font-size:2.2rem;margin:44px 0 14px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .tags li{border:2px solid var(--ink);padding:2px 12px;font-weight:600}
 .skillgroup{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-size:1.35rem;margin:18px 0 8px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px 34px}
+.duo h2{margin-top:0}
 .certs{list-style:none;padding:0;margin:0}
 .certs li{display:flex;gap:16px;padding:9px 0;border-bottom:2px dotted var(--soft)}
 .certs span{margin-left:auto;color:var(--soft);white-space:nowrap}
@@ -60,7 +62,7 @@ h2{font-size:2.2rem;margin:44px 0 14px}
 footer{border-top:3px solid var(--ink);margin-top:56px;padding-top:22px;padding-bottom:50px;color:var(--soft)}
 footer p{margin:0 0 4px}
 @media (max-width:900px){.port h3{font-size:1.65rem}}
-@media (max-width:720px){.rack{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:34px}.port h3{font-size:1.5rem}.job{grid-template-columns:1fr}.paper{padding:28px 22px}.certs li{flex-wrap:wrap;gap:0}}
+@media (max-width:720px){.rack{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:34px}.port h3{font-size:1.5rem}.job{grid-template-columns:1fr}.paper{padding:28px 22px}.certs li{flex-wrap:wrap;gap:0}.duo{grid-template-columns:1fr}}
 @media (max-width:400px){.port h3{font-size:1.25rem}}
 @media (prefers-reduced-motion:reduce){.plug,.port,.top a,.acts a{transition:none}.port:hover,.port:focus-visible,.port:hover .plug,.port:focus-visible .plug,.acts a:hover,.acts a:focus-visible{transform:none}}
 .who{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;gap:22px 34px}
