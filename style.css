@@ -72,4 +72,4 @@ footer p{margin:0 0 4px}
 .acts a{text-decoration:none;border:2px solid var(--ink);padding:9px 18px;background:#fdfcf9;box-shadow:4px 4px 0 var(--ink);transition:transform .2s,box-shadow .2s}
 .acts a:first-child{background:var(--c)}
 .acts a:hover,.acts a:focus-visible{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
-@media print{body{background:#fff}body::before,.top,.acts,footer{display:none}.paper{box-shadow:none;border:0;padding:0}.job,.road li{break-inside:avoid}h2{break-after:avoid}}
+@media print{body{background:#fff}body::before,.top,.acts,footer{display:none}.paper{box-shadow:none;border:0;padding:0}.job,.road li{break-inside:avoid}h2{break-after:avoid}.road li{position:static}.road li::before{display:none}}
